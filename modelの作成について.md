@@ -1,7 +1,6 @@
 1. table classの作成
 table classを作成し、modelの定義を記述する。
 class名はupper_camel_caseで記入することとなるため、必ずMetaにsnake_caseで変換したtable名を登録すること。
-
 https://tortoise-orm.readthedocs.io/en/latest/models.html?highlight=rename_table#the-meta-class
 
 2. migrationファイルへの登録
